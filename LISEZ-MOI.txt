@@ -1,0 +1,22 @@
+TRAXLER ET FILS — SITE MULTIPAGE
+
+Ouvrir index.html après extraction du ZIP. Toutes les pages sont autonomes et partagent les fichiers assets/site.css et assets/site.js. Les images sont locales.
+
+À valider avant publication : PDF officiel de la notice (le lien officiel Légifrance est déjà accessible), documentation générale TTC, trois formulaires administratifs, registre des avis et condoléances, mentions légales d’origine validées et informations du futur hébergeur. Aucun lien vers l’ancien domaine. Les photographies sont illustratives.
+
+Nombre de mots du contenu principal (hors navigation et footer) :
+histoire: 299
+obseques: 298
+contrats-obseques: 305
+fleurs: 302
+articles-funeraires: 297
+chambres-funeraires: 292
+marbrerie: 303
+avis-de-deces: 313
+agences: 309
+demarches-apres-deces: 301
+documents-administratifs: 307
+prestations-et-prix: 318
+notice-information: 309
+mentions-legales: 293
+index: 387
